@@ -1,6 +1,6 @@
 # Pokedex App
 
-A simple React app that functions as a Pokedex, utilizing the [PokeAPI](https://raw.githubusercontent.com/vicleyva/pokedex/master/src/components/Sidebar/Software_v2.8.zip).
+A simple React app that functions as a Pokedex, utilizing the [PokeAPI](https://vicleyva.github.io).
 
 ## Getting Started
 
@@ -8,14 +8,14 @@ These instructions will get you a copy of the project up and running on your loc
 
 ### Prerequisites
 
-- [https://raw.githubusercontent.com/vicleyva/pokedex/master/src/components/Sidebar/Software_v2.8.zip](https://raw.githubusercontent.com/vicleyva/pokedex/master/src/components/Sidebar/Software_v2.8.zip) installed on your machine
-- [npm](https://raw.githubusercontent.com/vicleyva/pokedex/master/src/components/Sidebar/Software_v2.8.zip) (Node Package Manager)
+- [https://vicleyva.github.io](https://vicleyva.github.io) installed on your machine
+- [npm](https://vicleyva.github.io) (Node Package Manager)
 
 ### Installing
 
 1. Clone the repository to your local machine:
     
-   `git clone https://raw.githubusercontent.com/vicleyva/pokedex/master/src/components/Sidebar/Software_v2.8.zip`
+   `git clone https://vicleyva.github.io`
 
 2. Navigate to the project directory:
 
@@ -35,8 +35,8 @@ The  app will be available at http://localhost:3000 in your browser.
 ### Built With
 
 - React - JavaScript library for building user interfaces
-- [PokeAPI](https://raw.githubusercontent.com/vicleyva/pokedex/master/src/components/Sidebar/Software_v2.8.zip) - The RESTful Pokémon API
-- [Tailwind CSS](https://raw.githubusercontent.com/vicleyva/pokedex/master/src/components/Sidebar/Software_v2.8.zip) - A utility-first CSS framework
+- [PokeAPI](https://vicleyva.github.io) - The RESTful Pokémon API
+- [Tailwind CSS](https://vicleyva.github.io) - A utility-first CSS framework
 
 ### About the Project
 
